@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="RegressionSuite" >
+    <test name="Module-1">
+        <classes>
+            <class name="testNG.TestNGClass">
+                <methods>
+                    <include name="sum" />
+                    <include name="sub" />
+                     <exclude name="mul"/>
+                     </methods>
+            </class>
+        </classes>
+    </test>
+
+
+    <test name="Module-2" >
+        <classes>
+            <class name="testNG.TestNGClass">
+                <methods>
+
+                    <include name="mul" />
+                    <include name="div"/>
+                     </methods>
+
+            </class>
+        </classes>
+
+    </test>
+
+</suite>
+
+

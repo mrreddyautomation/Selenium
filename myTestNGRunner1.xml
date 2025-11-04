@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="RegressionSuite" >
+    <test name="RegressionTesting">
+        <classes>
+            <class name="testNG.AnnotationBeforeTest">
+                <methods>
+                    <include name="method1" />
+                    <include name="method2" />
+                    <include name="method3"/>
+                    <include name="method4"/>
+                </methods>
+            </class>
+
+
+        </classes>
+    </test>
+
+    <test name="RegressionTesting-2">
+        <classes>
+            <class name="testNG.AnnotationBeforeTest">
+                <methods>
+                    <include name="method1" />
+                    <include name="method2" />
+                    <include name="method3"/>
+                    <include name="method4"/>
+                </methods>
+            </class>
+
+
+        </classes>
+    </test>
+
+</suite>

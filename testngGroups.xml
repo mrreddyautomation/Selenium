@@ -1,0 +1,16 @@
+<suite name="Time test Suite" verbose="1">
+
+    <groups>
+        <run>
+            <include name="Sanity" />
+            <include name="Regression" />
+        </run>
+    </groups>
+    <test name="Group Test">
+        <classes>
+            <class name="testNG.TestGroup1"/>
+
+            <class name="testNG.TestGroup2"/>
+        </classes>
+    </test>
+</suite>

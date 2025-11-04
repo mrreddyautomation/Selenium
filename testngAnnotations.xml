@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="RegressionSuite" >
+    <test name="Module-1">
+        <classes>
+            <class name="automationTests.Profile">
+                <methods>
+                    <include name="testProfile" />
+                    <include name="testDesc" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Module-2" >
+        <classes>
+            <class name="automationTests.Skills">
+                <methods>
+                    <include name="testToolExpertise" />
+                     </methods>
+            </class>
+            <class name="automationTests.LinksCount">
+                <methods>
+                    <include name="testLinkCount" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
+
+

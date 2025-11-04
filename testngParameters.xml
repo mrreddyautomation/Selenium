@@ -1,0 +1,16 @@
+<suite name="Time test Suite" verbose="1">
+    <parameter name="browser" value="chrome" />
+    <parameter name="url" value="http://www.google.com" />
+    <groups>
+        <run>
+<!--            <include name="Sanity" />-->
+            <include name="Regression" />
+        </run>
+    </groups>
+    <test name="Group Test">
+        <classes>
+            <class name="testNG.ParametersClass"/>
+
+        </classes>
+    </test>
+</suite>

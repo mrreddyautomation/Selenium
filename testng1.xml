@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="RegressionSuite" >
+    <test name="Module-1">
+        <classes>
+            <class name="selenium.Browsers">
+                <methods>
+                    <include name="chromeBrowser" />
+
+                     </methods>
+            </class>
+        </classes>
+    </test>
+
+
+
+
+
+</suite>
+
+

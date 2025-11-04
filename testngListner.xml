@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="RegressionSuite" >
+    <listeners>
+        <listener class-name="testNG.Listener"></listener>
+    </listeners>
+    <test name="test1">
+        <classes>
+            <class name="testNG.ListenerEg">
+                <methods>
+                    <include name="testMethod1" />
+                    <include name="testMethod2" />
+
+                     </methods>
+            </class>
+        </classes>
+    </test>
+
+
+    <test name="test2" >
+        <classes>
+            <class name="testNG.ListenerEg">
+                <methods>
+                    <include name="testMethod3" />
+                    <include name="testMethod4" />
+                     </methods>
+
+            </class>
+        </classes>
+
+    </test>
+
+</suite>
+
+
